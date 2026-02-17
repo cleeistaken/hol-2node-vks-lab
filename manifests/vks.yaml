@@ -36,7 +36,7 @@ spec:
                   topology.kubernetes.io/region: rack1
             - name: volumes
               value:
-              - capacity: 10Gi
+              - capacity: 100Gi
                 mountPath: /var/lib/containerd
                 name: containerd
                 storageClass: wcp-storage
@@ -56,7 +56,7 @@ spec:
                   topology.kubernetes.io/region: rack2
             - name: volumes
               value:
-              - capacity: 10Gi
+              - capacity: 100Gi
                 mountPath: /var/lib/containerd
                 name: containerd
                 storageClass: wcp-storage
