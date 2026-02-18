@@ -71,7 +71,7 @@ In this step, we configure the new namespace with a minimal set of default optio
 5. On the new namespace summary page, locate the **VM Service** panel, then select **Add VM Class**.
 6. In the **Add VM Class** window, select the following VM classes.
    * **best-effort-large**
-   * **best-effort-small*![img.png](img.png)*
+   * **best-effort-small**
 7. Back on the new namespace summary page, the **VM Class** panel should indicate the number of associated VM Classes.
 
 <details>
